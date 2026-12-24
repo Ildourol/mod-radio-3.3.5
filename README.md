@@ -8,18 +8,18 @@ A lightweight, crash-safe client-side live audio streaming modification and in-g
 
 Streams internet radio stations — including chillhop, ambient, retro, vaporwave, and custom Icecast, Shoutcast, MP3, AAC, and OGG streams — directly inside the game engine with independent volume control.
 
-> **Service notice:** The original **Turtle WoW Radio** server has been discontinued. Its Everlook relay presets are retained for reference but are no longer expected to work. You can still listen to the other available preset radio stations or paste your own streaming URL into the player to listen to a custom station. Availability of third-party streams may vary.
+> **Service notice:** The discontinued Turtle WoW Radio relay presets have been replaced with 2 OctoWoW Booty Bay Pirate Radio streams. Availability of third-party streams may vary.
 
 ---
 
 ## Preset Stations Included
 
-The player comes pre-configured with 6 station entries. The 2 original Turtle WoW relays have been discontinued; the other stations and custom stream URLs remain usable subject to stream availability:
+The player comes pre-configured with 6 station entries, including 2 OctoWoW radio presets:
 
 | Station | Genre | Stream URL |
 | :--- | :--- | :--- |
-| **Everlook Relay 1 (TWoW)** | Discontinued Turtle WoW Radio relay | `http://radiodirect.turtle-music.org/stream` |
-| **Everlook Relay 2 (TWoW)** | Discontinued Turtle WoW Radio backup relay | `http://radiodirect2.turtle-music.org/stream` |
+| **Booty Bay Pirate Radio** | OctoWoW pirate radio | `https://radio.octowow.st/listen/booty_bay_pirate_radio/radio.mp3` |
+| **Booty Bay Thematic Tower** | OctoWoW thematic radio | `https://radio.octowow.st/listen/booty_bay_pirate_radio_thematic_tower/radio.mp3` |
 | **Nightwave Plaza** | Vaporwave / Future Funk | `http://radio.plaza.one/mp3` |
 | **SomaFM Groove Salad** | Ambient / Downtempo | `http://ice1.somafm.com/groovesalad-128-mp3` |
 | **Lofi Girl** | Chill Beats / Lo-Fi Hip Hop | `http://stream.zeno.fm/f3wvbbqmdg8uv` |
@@ -30,7 +30,7 @@ The player comes pre-configured with 6 station entries. The 2 original Turtle Wo
 ## Features
 
 - **Expanded In-Game Player Window (420 x 395):**
-  - **One-Click Presets:** Instant tuning buttons for the pre-configured stations (the 2 discontinued Turtle WoW relays no longer work).
+  - **One-Click Presets:** Instant tuning buttons for the pre-configured stations.
   - **Custom Stream URL Input:** Paste any live web stream URL into the input field and hit Play.
   - **Minimap Launcher Button (QOLAddon Style):** Circular 32x32 button with tracking ring border and Goblin iconography positioned around the Minimap ring. Left-Click to open/close player, Right-Click to Play/Stop current stream, and drag smoothly around the minimap circle to reposition.
   - **Unified Auto-Pause on Minimize / Leaving Window:** Automatically pauses radio audio whenever the game window is minimized (fullscreen or windowed) or when you leave/unfocus the game window in windowed mode, and automatically resumes the instant you focus back into WoW. Can be toggled via the checkbox in the UI or `/radio min`.
@@ -102,8 +102,8 @@ You can easily customize the preset list by editing:
 Find the `STATIONS` table at the top of the file:
 ```lua
 local STATIONS = {
-    { name = "Everlook Relay 1 (TWoW)", url = "http://radiodirect.turtle-music.org/stream" },
-    { name = "Everlook Relay 2 (TWoW)", url = "http://radiodirect2.turtle-music.org/stream" },
+    { name = "Booty Bay Pirate Radio", url = "https://radio.octowow.st/listen/booty_bay_pirate_radio/radio.mp3" },
+    { name = "Booty Bay Thematic Tower", url = "https://radio.octowow.st/listen/booty_bay_pirate_radio_thematic_tower/radio.mp3" },
     { name = "Nightwave Plaza (Vaporwave)", url = "http://radio.plaza.one/mp3" },
     { name = "SomaFM Groove Salad (Ambient)", url = "http://ice1.somafm.com/groovesalad-128-mp3" },
     { name = "Lofi Girl (Chill Beats)", url = "http://stream.zeno.fm/f3wvbbqmdg8uv" },

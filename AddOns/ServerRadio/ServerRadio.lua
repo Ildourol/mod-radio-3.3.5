@@ -13,8 +13,8 @@ ServerRadioDB = ServerRadioDB or {
 }
 
 local STATIONS = {
-    { name = "Everlook Relay 1 (TWoW)", url = "http://radiodirect.turtle-music.org/stream" },
-    { name = "Everlook Relay 2 (TWoW)", url = "http://radiodirect2.turtle-music.org/stream" },
+    { name = "Booty Bay Pirate Radio", url = "https://radio.octowow.st/listen/booty_bay_pirate_radio/radio.mp3" },
+    { name = "Booty Bay Thematic Tower", url = "https://radio.octowow.st/listen/booty_bay_pirate_radio_thematic_tower/radio.mp3" },
     { name = "Nightwave Plaza (Vaporwave)", url = "http://radio.plaza.one/mp3" },
     { name = "SomaFM Groove Salad (Ambient)", url = "http://ice1.somafm.com/groovesalad-128-mp3" },
     { name = "Lofi Girl (Chill Beats)", url = "http://stream.zeno.fm/f3wvbbqmdg8uv" },
